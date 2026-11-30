@@ -9,13 +9,14 @@ Kelas: Pemrograman Web A
 
 
 **Deskripsi**
+
 Tugas E07 adalah tugas mendeploy web yang sudah dibuat agar bisa dibuka semua orang.
 
-**Live URL: ** https://sayyidfaiz.alwaysdata.net/
+**Live URL:** https://sayyidfaiz.alwaysdata.net/
 
-###Hosting Type: **Alwaysdata
+### Hosting Type: Alwaysdata (Freeplan)
 
-**Deployment Steps: **
+### Deployment Steps: 
 1. Mengkonfigurasi config.php agar bisa membaca credential dari .env
 2. Membuat MySQL Database dan user di Alwaysdata dan import database lokal ke database Alwaysdata
 3. Membuat .env di ~/www dengan Alwaysdata MySQL credential dan memastikan uploads/ sudah ada permission
